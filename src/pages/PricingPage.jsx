@@ -36,7 +36,7 @@ const PricingPage = () => {
       name: "AI Scale Up",
       price: "$15,000",
       description: "Comprehensive software suite with advanced AI, fine-tuning, and robust security.",
-      features: ["Custom LLM Fine-tuning", "Autonomous Agents", "Full-stack Scalability", "Mobile App (iOS/Android)", "Performance Benchmarking", "Priority Support"],
+      features: ["Custom LLM Fine-tuning", "Autonomous Agents", "Full-stack Scalability", "AI Security Threat Audit", "Performance Benchmarking", "Priority Support"],
       isFeatured: true
     },
     {

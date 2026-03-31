@@ -1,5 +1,5 @@
 import React from 'react';
-import { Cpu, Terminal, Smartphone, Zap, CheckCircle, ArrowRight } from 'lucide-react';
+import { Cpu, Terminal, ShieldCheck, Zap, CheckCircle, ArrowRight } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Button from '../components/UI/Button';
@@ -40,10 +40,10 @@ const ProductPage = () => {
       features: ["Microservices", "Real-time Systems", "Cloud-native Design", "API Engineering"]
     },
     {
-      icon: Smartphone,
-      title: "Mobile Experiences",
-      description: "Beautifully designed mobile apps for iOS and Android with integrated AI capabilities for modern users.",
-      features: ["Cross-platform Dev", "Native Performance", "AI Integration", "User-centric UI"]
+      icon: ShieldCheck,
+      title: "AI Security & Red Teaming",
+      description: "Comprehensive threat analysis and hardening for LLM applications. We mitigate risks like prompt injection and data poisoning using OWASP frameworks.",
+      features: ["OWASP LLM Hardening", "Adversarial Red Teaming", "Data Integrity Audits", "Safety & Governance"]
     }
   ];
 
@@ -86,7 +86,7 @@ const ProductPage = () => {
               <Button size="lg" className="w-full sm:w-auto px-10">Start a Project</Button>
               <Button variant="secondary" size="lg" className="w-full sm:w-auto flex items-center space-x-2 px-10 group">
                 <span>See Our Work</span>
-                <ArrowRight className="h-4 w-4 transform group-hover:translate-x-1 transition-transform" />
+                <span className="transform group-hover:translate-x-1 transition-transform">→</span>
               </Button>
             </motion.div>
           </motion.div>
